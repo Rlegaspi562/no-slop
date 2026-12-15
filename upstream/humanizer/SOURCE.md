@@ -6,8 +6,8 @@ at the revision tracked below.
 <!-- no-slop-source:start -->
 Source: https://github.com/blader/humanizer
 Ref: main
-Pinned commit: `523374dee72d67c7b2b5f858ea0094ffda49c3ac`
-Fetched: 2026-08-09
+Pinned commit: `a7d8ee075f06e624024beac0d4485b179a5e16ab`
+Fetched: 2026-12-15
 Version: 2.9.1
 <!-- no-slop-source:end -->
 
